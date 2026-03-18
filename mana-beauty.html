@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mana Beauty | Premier Beauty Salon in Bay Harbor Islands, FL</title>
+    <meta name="description" content="Mana Beauty is a premier beauty salon in Bay Harbor Islands, FL. Specializing in manicures, pedicures, lash extensions, facials, and microblading. Rated 4.8 stars with 84+ reviews. Schedule your appointment today.">
+    <meta name="keywords" content="beauty salon, manicures, pedicures, lash extensions, facials, microblading, Bay Harbor Islands, Miami, nail salon">
+    <meta name="author" content="Mana Beauty">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Mana Beauty | Premier Beauty Salon in Bay Harbor Islands, FL">
+    <meta property="og:description" content="Experience luxury beauty services at Mana Beauty. Manicures, pedicures, lash extensions, facials, and microblading by expert technicians.">
+    <meta property="og:type" content="business.business">
+    <meta property="og:url" content="https://manabeauty.com">
+    <meta property="og:image" content="https://manabeauty.com/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mana Beauty | Premier Beauty Salon">
+    <meta name="twitter:description" content="Experience luxury beauty services at Mana Beauty. Rated 4.8 stars with expert technicians.">
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BeautySalon",
+        "name": "Mana Beauty",
+        "image": "https://manabeauty.com/salon-image.jpg",
+        "description": "Premier beauty salon in Bay Harbor Islands, FL offering manicures, pedicures, lash extensions, facials, and microblading services.",
+        "telephone": "(786) 216-7374",
+        "url": "https://manabeauty.com",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1160 Kane Concourse #100A",
+            "addressLocality": "Bay Harbor Islands",
+            "addressRegion": "FL",
+            "postalCode": "33154",
+            "addressCountry": "US"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 25.8864787,
+            "longitude": -80.1325752
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.8",
+            "reviewCount": "84"
+        },
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+                "opens": "09:00",
+                "closes": "17:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Sunday",
+                "opens": "11:00",
+                "closes": "17:00"
+            }
+        ],
+        "priceRange": "$$",
+        "sameAs": [
+            "https://squareup.com"
+        ],
+        "areaServed": {
+            "@type": "City",
+            "name": "Bay Harbor Islands, Miami, Florida"
+        }
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            color: #2d2d2d;
+            background-color: #faf7f4;
+            line-height: 1.6;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 600;
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            line-height: 1.2;
+        }
+
+        h2 {
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            margin-bottom: 1.5rem;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            font-size: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(250, 247, 244, 0.98);
+            backdrop-filter: blur(10px);
+            padding: 1.25rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(45, 45, 45, 0.05);
+        }
+
+        .logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #c4917b;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #2d2d2d;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #c4917b;
+        }
+
+        .cta-button {
+            background-color: #c4917b;
+            color: #faf7f4;
+            padding: 0.75rem 1.5rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .cta-button:hover {
+            background-color: #8b6f5e;
+            transform: translateY(-2px);
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            gap: 0.4rem;
+        }
+
+        .hamburger span {
+            width: 25px;
+            height: 3px;
+            background-color: #2d2d2d;
+            border-radius: 2px;
+            transition: all 0.3s ease;
+        }
+
+        /* Hero Section */
+        .hero {
+            margin-top: 70px;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, #faf7f4 0%, #f0e6df 50%, #faf7f4 100%);
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(196, 145, 123, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -5%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(139, 111, 94, 0.08) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 8s ease-in-out infinite reverse;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(30px); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            max-width: 700px;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .rating-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background-color: rgba(196, 145, 123, 0.15);
+            padding: 0.75rem 1.5rem;
+            border-radius: 30px;
+            margin-bottom: 2rem;
+            font-weight: 600;
+            color: #8b6f5e;
+        }
+
+        .stars {
+            color: #c4917b;
+            font-size: 1.1rem;
+        }
+
+        .hero-content h1 {
+            color: #2d2d2d;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .hero-tagline {
+            font-size: 1.25rem;
+            color: #8b6f5e;
+            margin-bottom: 2rem;
+            font-style: italic;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-button-primary {
+            background-color: #c4917b;
+            color: #faf7f4;
+            padding: 1rem 2.5rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            border: 2px solid #c4917b;
+            cursor: pointer;
+            font-size: 1rem;
+            display: inline-block;
+        }
+
+        .cta-button-primary:hover {
+            background-color: #8b6f5e;
+            border-color: #8b6f5e;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(196, 145, 123, 0.2);
+        }
+
+        .cta-button-secondary {
+            background-color: transparent;
+            color: #c4917b;
+            padding: 1rem 2.5rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            border: 2px solid #c4917b;
+            cursor: pointer;
+            font-size: 1rem;
+            display: inline-block;
+        }
+
+        .cta-button-secondary:hover {
+            background-color: #c4917b;
+            color: #faf7f4;
+            transform: translateY(-3px);
+        }
+
+        /* Stats Section */
+        .stats {
+            background-color: #f0e6df;
+            padding: 5rem 2rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .stat-card {
+            text-align: center;
+            padding: 2rem;
+            border-radius: 15px;
+            background-color: rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(10px);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(196, 145, 123, 0.15);
+        }
+
+        .stat-number {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 3.5rem;
+            color: #c4917b;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            color: #8b6f5e;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .service-card {
+            background: linear-gradient(135deg, rgba(250, 247, 244, 0.8) 0%, rgba(240, 230, 223, 0.8) 100%);
+            padding: 2.5rem;
+            border-radius: 15px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(196, 145, 123, 0.1);
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(196, 145, 123, 0.15);
+            border-color: rgba(196, 145, 123, 0.3);
+        }
+
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, rgba(196, 145, 123, 0.15) 0%, rgba(139, 111, 94, 0.1) 100%);
+            border-radius: 50%;
+        }
+
+        .service-icon svg {
+            width: 50px;
+            height: 50px;
+            stroke: #c4917b;
+            fill: none;
+            stroke-width: 1.5;
+        }
+
+        .service-card h3 {
+            margin-bottom: 1rem;
+            color: #2d2d2d;
+        }
+
+        .service-card p {
+            color: #8b6f5e;
+            line-height: 1.8;
+        }
+
+        /* Reviews Section */
+        .reviews {
+            background-color: #f0e6df;
+            padding: 5rem 2rem;
+        }
+
+        .reviews-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .review-card {
+            background-color: rgba(255, 255, 255, 0.7);
+            padding: 2rem;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border-left: 4px solid #c4917b;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .review-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(196, 145, 123, 0.15);
+        }
+
+        .review-stars {
+            color: #c4917b;
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .review-text {
+            color: #2d2d2d;
+            margin-bottom: 1.5rem;
+            font-style: italic;
+            line-height: 1.8;
+        }
+
+        .review-author {
+            color: #8b6f5e;
+            font-weight: 700;
+            font-size: 0.95rem;
+        }
+
+        /* Location Section */
+        .location {
+            padding: 5rem 2rem;
+            background-color: #faf7f4;
+        }
+
+        .location-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .map-container {
+            position: relative;
+            width: 100%;
+            padding-bottom: 100%;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(196, 145, 123, 0.15);
+        }
+
+        .map-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            border-radius: 15px;
+        }
+
+        .location-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .info-block {
+            background-color: #f0e6df;
+            padding: 2rem;
+            border-radius: 15px;
+            border-left: 4px solid #c4917b;
+        }
+
+        .info-block h3 {
+            margin-bottom: 1rem;
+            color: #2d2d2d;
+        }
+
+        .info-block p {
+            color: #8b6f5e;
+            margin-bottom: 0.5rem;
+        }
+
+        .hours-list {
+            list-style: none;
+            color: #8b6f5e;
+        }
+
+        .hours-list li {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.5rem 0;
+            border-bottom: 1px solid rgba(196, 145, 123, 0.1);
+        }
+
+        .hours-list li:last-child {
+            border-bottom: none;
+        }
+
+        .hours-list .day {
+            font-weight: 600;
+            color: #2d2d2d;
+        }
+
+        .hours-list .time {
+            color: #8b6f5e;
+        }
+
+        .hours-list .today .day,
+        .hours-list .today .time {
+            color: #c4917b;
+            font-weight: 700;
+        }
+
+        .contact-link {
+            color: #c4917b;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .contact-link:hover {
+            color: #8b6f5e;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, rgba(196, 145, 123, 0.1) 0%, rgba(139, 111, 94, 0.05) 100%);
+            padding: 5rem 2rem;
+            text-align: center;
+        }
+
+        .cta-content {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .cta-section h2 {
+            margin-bottom: 1.5rem;
+            color: #2d2d2d;
+        }
+
+        .cta-section p {
+            font-size: 1.1rem;
+            color: #8b6f5e;
+            margin-bottom: 2rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2d2d2d;
+            color: #f0e6df;
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.95rem;
+        }
+
+        footer a {
+            color: #c4917b;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: #f0e6df;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav {
+                padding: 1rem 1.5rem;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 70px;
+                left: 0;
+                right: 0;
+                flex-direction: column;
+                background-color: rgba(250, 247, 244, 0.98);
+                padding: 2rem;
+                gap: 1.5rem;
+                box-shadow: 0 10px 20px rgba(45, 45, 45, 0.1);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .hamburger.active span:nth-child(1) {
+                transform: rotate(45deg) translate(10px, 10px);
+            }
+
+            .hamburger.active span:nth-child(2) {
+                opacity: 0;
+            }
+
+            .hamburger.active span:nth-child(3) {
+                transform: rotate(-45deg) translate(7px, -7px);
+            }
+
+            .hero {
+                margin-top: 60px;
+                padding: 2rem 0;
+                min-height: auto;
+            }
+
+            .hero-content {
+                padding: 1.5rem;
+            }
+
+            .hero-tagline {
+                font-size: 1.1rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .cta-button-primary,
+            .cta-button-secondary {
+                width: 100%;
+            }
+
+            .stats {
+                grid-template-columns: 1fr;
+                padding: 3rem 1rem;
+            }
+
+            .services {
+                padding: 3rem 1rem;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .reviews {
+                padding: 3rem 1rem;
+            }
+
+            .reviews-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .location {
+                padding: 3rem 1rem;
+            }
+
+            .location-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .cta-section {
+                padding: 3rem 1rem;
+            }
+
+            h2 {
+                font-size: 1.8rem;
+            }
+
+            h3 {
+                font-size: 1.3rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            .logo {
+                font-size: 1.5rem;
+            }
+
+            .nav-links {
+                top: 60px;
+            }
+
+            .hero {
+                margin-top: 60px;
+            }
+
+            .rating-badge {
+                flex-direction: column;
+                gap: 0.3rem;
+            }
+
+            .stat-number {
+                font-size: 2.5rem;
+            }
+
+            .cta-button-primary,
+            .cta-button-secondary {
+                padding: 0.75rem 1.5rem;
+                font-size: 0.95rem;
+            }
+
+            .hero-buttons {
+                gap: 0.75rem;
+            }
+
+            .service-icon {
+                width: 60px;
+                height: 60px;
+            }
+
+            .service-icon svg {
+                width: 40px;
+                height: 40px;
+            }
+        }
+
+        /* Accessibility */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation: none !important;
+                transition: none !important;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            nav,
+            .hero-buttons,
+            .cta-section {
+                display: none;
+            }
+
+            body {
+                background-color: white;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <a href="#" class="logo">Mana Beauty</a>
+        <ul class="nav-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#location">Location</a></li>
+            <li><a href="tel:(786) 216-7374" class="cta-button">Call Now</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="rating-badge">
+                <span class="stars">★★★★★</span>
+                <span>4.8 Stars • 84 Reviews</span>
+            </div>
+            <h1>Elevate Your Beauty Experience</h1>
+            <p class="hero-tagline">Premium salon services for the modern woman. Where luxury meets expertise.</p>
+            <div class="hero-buttons">
+                <a href="https://squareup.com" class="cta-button-primary">Book an Appointment</a>
+                <a href="tel:(786) 216-7374" class="cta-button-secondary">Call (786) 216-7374</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stat-card">
+            <div class="stat-number">4.8★</div>
+            <div class="stat-label">Expert Rating</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number">84+</div>
+            <div class="stat-label">Satisfied Reviews</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number">7</div>
+            <div class="stat-label">Days Open Weekly</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number">10+</div>
+            <div class="stat-label">Expert Technicians</div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="section-title">
+            <h2>Our Premium Services</h2>
+            <p style="color: #8b6f5e; font-size: 1.1rem;">Comprehensive beauty solutions tailored to your needs</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14zM7 7h10v2H7zm0 4h10v2H7zm0 4h7v2H7z"/>
+                    </svg>
+                </div>
+                <h3>Manicures & Pedicures</h3>
+                <p>Russian gel manicures that last up to 4 weeks with expert attention to detail and nail health restoration.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11zm3.5 6.5c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5z"/>
+                    </svg>
+                </div>
+                <h3>Lash Extensions</h3>
+                <p>Beautiful, natural-looking lash extensions that enhance your eyes and boost your confidence daily.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2c5.33 4.55 8 8.48 8 11.8 0 4.98-3.8 8.2-8 8.2s-8-3.22-8-8.2C4 10.48 6.67 6.55 12 2zm0 18c3.35 0 6-2.57 6-6.2 0-2.34-1.95-5.44-6-9.14-4.05 3.7-6 6.79-6 9.14 0 3.63 2.65 6.2 6 6.2z"/>
+                    </svg>
+                </div>
+                <h3>Facials</h3>
+                <p>Customized facial treatments to rejuvenate and refresh your skin with premium products and techniques.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M11 7h2v2h-2V7zm0 4h2v6h-2v-6zm1-9C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/>
+                    </svg>
+                </div>
+                <h3>Microblading</h3>
+                <p>Semi-permanent eyebrow tattooing for perfectly shaped, natural-looking brows that last months.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews" id="reviews">
+        <div class="reviews-container">
+            <div class="section-title">
+                <h2>What Our Clients Say</h2>
+                <p style="color: #8b6f5e; font-size: 1.1rem;">Join hundreds of satisfied beauty enthusiasts</p>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Lorna is amazing! I get a Russian gel manicure! My nails lasted for up to 4 weeks and looked like they were at the 3 week mark."</p>
+                    <p class="review-author">— Despina Triantafilidis</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Lorna is the best!! She not only does beautiful manicures but she actually helped heal my nails. Highly recommend!!"</p>
+                    <p class="review-author">— Em R</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Lorna is hands-down the best nail technician I have ever worked with. She is so talented and detail oriented."</p>
+                    <p class="review-author">— Alexa Arteaga</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location" id="location">
+        <div class="location-container">
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3592.3456789012345!2d-80.1325752!3d25.8864787!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d9b0a0a0a0a0a1%3A0x1234567890abcdef!2s1160%20Kane%20Concourse%20%23100A%2C%20Bay%20Harbor%20Islands%2C%20FL%2033154!5e0!3m2!1sen!2sus!4v1234567890123" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="location-info">
+                <div class="info-block">
+                    <h3>Visit Us</h3>
+                    <p><strong>Mana Beauty</strong></p>
+                    <p>1160 Kane Concourse #100A</p>
+                    <p>Bay Harbor Islands, FL 33154</p>
+                    <a href="https://maps.google.com/?q=1160+Kane+Concourse+%23100A,+Bay+Harbor+Islands,+FL+33154" target="_blank" rel="noopener noreferrer" class="contact-link">Get Directions →</a>
+                </div>
+                <div class="info-block">
+                    <h3>Hours of Operation</h3>
+                    <ul class="hours-list">
+                        <li><span class="day">Monday</span><span class="time">9 AM – 5 PM</span></li>
+                        <li><span class="day">Tuesday</span><span class="time">9 AM – 5 PM</span></li>
+                        <li><span class="day">Wednesday</span><span class="time">9 AM – 5 PM</span></li>
+                        <li><span class="day">Thursday</span><span class="time">9 AM – 5 PM</span></li>
+                        <li><span class="day">Friday</span><span class="time">9 AM – 5 PM</span></li>
+                        <li><span class="day">Saturday</span><span class="time">9 AM – 5 PM</span></li>
+                        <li><span class="day">Sunday</span><span class="time">11 AM – 5 PM</span></li>
+                    </ul>
+                </div>
+                <div class="info-block">
+                    <h3>Get in Touch</h3>
+                    <p>
+                        <a href="tel:(786) 216-7374" class="contact-link">(786) 216-7374</a>
+                    </p>
+                    <p>
+                        <a href="https://squareup.com" target="_blank" rel="noopener noreferrer" class="contact-link">Book Online →</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2>Ready to Experience Mana Beauty?</h2>
+            <p>Join our community of satisfied clients and discover why we're Bay Harbor Islands' premier beauty destination.</p>
+            <a href="https://squareup.com" class="cta-button-primary" style="margin-right: 1rem;">Book Your Appointment</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Mana Beauty. All rights reserved. | Serving Bay Harbor Islands, Miami, and surrounding areas.</p>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navLinks.classList.toggle('active');
+        });
+
+        // Close menu when a link is clicked
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // Highlight current day in hours
+        function highlightCurrentDay() {
+            const days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+            const today = days[new Date().getDay()];
+
+            document.querySelectorAll('.hours-list li').forEach((li, index) => {
+                const dayName = li.querySelector('.day').textContent.trim();
+                if (dayName === today) {
+                    li.classList.add('today');
+                }
+            });
+        }
+
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            highlightCurrentDay();
+        });
+
+        // Smooth scroll behavior for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
